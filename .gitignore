@@ -1,0 +1,15 @@
+# Model weights — multi-GB, fetched separately (see README "Setup")
+models/
+*.gguf
+
+# Upstream llama.cpp — cloned by the user, not vendored
+llama.cpp/
+
+# Claude Code per-checkout permissions
+.claude/settings.local.json
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
